@@ -1,0 +1,2 @@
+minimumReleaseAgeExclude:
+  - '@types/three@0.188.0'
