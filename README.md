@@ -2,6 +2,9 @@
 
 Studio de shaders plein écran (Next.js + three.js + lil-gui) pour générer des fonds d'écran.
 
+- **Créer ton fond d'écran** : https://shader-background.vercel.app (réglages dans le panneau, `E` pour exporter en PNG, jusqu'en 5K)
+- **Télécharger les fonds d'écran 4K déjà rendus** : [Releases](https://github.com/louisdescotes/shader-background/releases), un zip par shader
+
 ```bash
 pnpm dev        # http://localhost:3000
 ```
